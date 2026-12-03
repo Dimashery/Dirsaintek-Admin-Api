@@ -1,0 +1,23 @@
+#pustaka hasil npm install
+node_modules/
+
+#hasil build
+dist/
+
+#file rahasia (kecuali example) 
+.env
+.env*
+!.env.example
+
+# Log
+*.log
+npm-debug.log*
+
+#hasil uji coba (coverage)
+coverage/
+
+# file bawaan sistem dan editor
+.DS_Store
+Thumbs.db 
+.idea/
+
