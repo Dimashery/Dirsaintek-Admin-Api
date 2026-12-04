@@ -21,3 +21,5 @@ coverage/
 Thumbs.db 
 .idea/
 
+
+/src/generated/prisma
