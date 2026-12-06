@@ -6,8 +6,8 @@ import { HealthService } from './health.service.js';
 export class HealthController {
     constructor(private readonly healthService: HealthService) {}
 
-    @Get()
+    @Get('db')
     check() {
-        return this.healthService.check();
+        return this.healthService.checkDatabase();
     }
 }
